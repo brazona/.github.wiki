@@ -14,22 +14,22 @@ Uma das principais propostas da organização é oferecer aos clientes uma diver
 A Brazona Tech reúne 4 setores de atuação dentro do mercado tecnológico, definidos e  diversificados para atender às variadas demandas do mercado.
 
 
-### BRSIG
+### BR SIG
 ---
 
 Este catálogo de software focado em fornecer ferramentas de gestão e gerência empresarial, oferecendo soluções a diversos segmentos do mercado público e privado, desde e-commerce, desenvolvimento de software, logística internacional e a gestão da cadeia de suprimentos até a gestão financeira.
 
-### BRGAMES
+### BR GAMES
 ---
 
 Este setor da Brazona responsável pelo desenvolvimento de jogos digitais, um nicho pouco investido no Brasil mas que possui um dos maiores mercados consumidores de games.
 
-### BRSERVICES
+### BR SERVICES
 ---
 
 O conhecimento e experiência adquirido nos processos de desenvolvimento das próprias aplicações também são ofertados ao mercado, com profissionais qualificados e estrutura organizacional pronta para o setor de tecnologia, a Branoza BR Service tem como proposta prestar serviços de consultoria e desenvolvimento.
 
-### BREDUCATION
+### BR EDUCATION
 ---
 
 Com propósito de disseminar conhecimento essa área dedicasse a criar conteúdo didático para atuais e futuros profissionais da tecnologia.
