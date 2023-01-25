@@ -7,4 +7,4 @@ E assim como a floresta, a Amazônia é um ecossistema diversificado, a mesma ca
 
 Brazona tech tem o intuído evidenciar a proposta de valor do negócio, a representação do setor brasileiro de tecnologia e a relação com um dos maiores patrimônios da humanidade a floresta amazonia, a menção ao maior ecossistema brasileiro também inspira esta empresa que compartilha da característica da diversidade.
 
-![](https://drive.google.com/file/d/1lSioDQpvLvWvlKVKhTUXGKxIOou8MqkL/view?usp=share_link)
+[logotipo](https://drive.google.com/file/d/1lSioDQpvLvWvlKVKhTUXGKxIOou8MqkL/view?usp=share_link)
