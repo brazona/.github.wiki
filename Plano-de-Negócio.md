@@ -1,6 +1,7 @@
-## Proposta de valor
+## Business Model Canvas
 
 Como você já sabe, uma startup é um negócio inovador desenvolvido em meio a um mercado de extremas incertezas, ou seja, um mercado novo, muitas vezes sem histórico e de pouca ou nenhuma previsibilidade. Tudo que você supor sobre seu modelo de negócios é uma hipótese! Nesse contexto, a ferramenta Business Model Canvas, ou Canvas para os íntimos, oferece uma lógica facilitada para que possamos organizar e visualizar uma ideia, mesmo em meio a tantas incertezas.
+
 
 ## Sumário Executivo
 
